@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Experience Survey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;1,200&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <h1 id="title">Digital Experience Survey</h1>
+      <p id="description">
+        Share your feedback to help refine the interface and workflow
+      </p>
+    </header>
+
+    <form id="survey-form">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input
+          type="text"
+          name="name"
+          id="name"
+          class="form-control"
+          placeholder="Enter your name"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          class="form-control"
+          placeholder="Enter your email"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="number">Age (optional)</label>
+        <input
+          type="number"
+          name="age"
+          id="number"
+          min="10"
+          max="99"
+          class="form-control"
+          placeholder="Age"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="dropdown">Which option best describes your current role?</label>
+        <select id="dropdown" name="role" class="form-control" required>
+          <option disabled selected value="">Select current role</option>
+          <option value="designer">Designer</option>
+          <option value="developer">Front-End Developer</option>
+          <option value="product">Product / Founder</option>
+          <option value="student">Student / Learner</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <fieldset class="form-group">
+        <legend>Would you recommend this workflow or service?</legend>
+        <label class="option-label">
+          <input name="recommend" value="definitely" type="radio" class="input-radio" checked />
+          Definitely
+        </label>
+        <label class="option-label">
+          <input name="recommend" value="maybe" type="radio" class="input-radio" />
+          Maybe
+        </label>
+        <label class="option-label">
+          <input name="recommend" value="not-sure" type="radio" class="input-radio" />
+          Not sure
+        </label>
+      </fieldset>
+
+      <div class="form-group">
+        <label for="most-like">What matters most to you in a web experience?</label>
+        <select id="most-like" name="mostLike" class="form-control" required>
+          <option disabled selected value="">Select an option</option>
+          <option value="ui-craft">Visual & UI Craft</option>
+          <option value="performance">Speed & Performance</option>
+          <option value="accessibility">Accessibility & Usability</option>
+          <option value="responsiveness">Responsive Layout</option>
+        </select>
+      </div>
+
+      <fieldset class="form-group">
+        <legend>
+          Which areas would you like to see expanded?
+          <span class="clue">(Check all that apply)</span>
+        </legend>
+        <label class="option-label">
+          <input name="focus" value="design-systems" type="checkbox" class="input-checkbox" />
+          Design Systems
+        </label>
+        <label class="option-label">
+          <input name="focus" value="interactive-ui" type="checkbox" class="input-checkbox" />
+          Interactive UI Components
+        </label>
+        <label class="option-label">
+          <input name="focus" value="animations" type="checkbox" class="input-checkbox" />
+          Motion & Transitions
+        </label>
+        <label class="option-label">
+          <input name="focus" value="a11y" type="checkbox" class="input-checkbox" />
+          Accessibility Audits
+        </label>
+        <label class="option-label">
+          <input name="focus" value="perf" type="checkbox" class="input-checkbox" />
+          Performance Optimization
+        </label>
+      </fieldset>
+
+      <div class="form-group">
+        <label for="comments">Any comments or suggestions?</label>
+        <textarea
+          id="comments"
+          class="input-textarea"
+          name="comment"
+          placeholder="Enter your comment here..."
+        ></textarea>
+      </div>
+
+      <div class="form-group">
+        <button type="submit" id="submit" class="submit-button">
+          Submit
+        </button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
+EOF

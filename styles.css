@@ -1,0 +1,156 @@
+:root {
+  --color-text: #ffffff;
+  --color-darksienna: rgb(173, 135, 105);
+  --color-lightsienna: rgb(215, 186, 163);
+  --color-form: rgb(115, 93, 82);
+  --color-btn: #ffcc00;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: linear-gradient(115deg, var(--color-darksienna), var(--color-lightsienna)) fixed;
+  min-height: 100vh;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}
+
+.header {
+  padding: 2.5rem 0.5rem 1rem;
+  line-height: 1.25;
+}
+
+#title {
+  text-align: center;
+  margin: 0 0 0.85rem;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+#description {
+  text-align: center;
+  margin: 0 auto;
+  max-width: 540px;
+  line-height: 1.4;
+  font-style: italic;
+  font-weight: 200;
+  font-size: 1.15rem;
+  text-shadow: 1px 1px 1px rgb(0 0 0 / 35%);
+}
+
+form {
+  background: var(--color-form);
+  padding: 1.75rem;
+  border-radius: 6px;
+}
+
+fieldset.form-group {
+  border: 0;
+  padding: 0.25rem 0;
+}
+
+legend {
+  padding: 0;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.clue {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.form-group {
+  margin: 0 0 1.25rem;
+  padding: 0.25rem 0;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.45rem;
+}
+
+.option-label {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+  cursor: pointer;
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  min-height: 2.4rem;
+  padding: 0.4rem 0.75rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #2b2623;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+}
+
+.input-radio,
+.input-checkbox {
+  flex: 0 0 auto;
+  margin: 0 0.6rem 0 0;
+  width: 1.15rem;
+  height: 1.15rem;
+  cursor: pointer;
+}
+
+.input-textarea {
+  display: block;
+  min-height: 130px;
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #2b2623;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.submit-button {
+  display: block;
+  width: 100%;
+  padding: 0.8rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  background: var(--color-btn);
+  color: #111111;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.15s ease-in-out;
+}
+
+.submit-button:hover {
+  opacity: 0.85;
+}
+EOF
